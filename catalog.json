@@ -47,6 +47,15 @@
       "evals": "tests/story-implementation-map-evals.md"
     },
     {
+      "name": "strategy-execution-control",
+      "display_name": "Контроль исполнения стратегии",
+      "path": "skills/strategy-execution-control",
+      "status": "ready",
+      "source_url": "https://sociotech.center/mcp",
+      "docs": "docs/strategy-execution-control.md",
+      "evals": "tests/strategy-execution-control-evals.md"
+    },
+    {
       "name": "strategy-maturity-assessment",
       "display_name": "Оценка зрелости стратегирования",
       "path": "skills/strategy-maturity-assessment",

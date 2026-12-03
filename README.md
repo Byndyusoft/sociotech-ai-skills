@@ -9,8 +9,8 @@ MCP и применять сквозные практики поверх эти�
 - **Нотации инструментов** — как правильно построить и проверить конкретную
   карту: элементы, связи, типовые ошибки, топологии, приёмы фасилитации.
 - **Сквозные скиллы** — как работать с проектом целиком или применить практику,
-  которая опирается на несколько инструментов: проектные операции, оценка
-  зрелости стратегирования.
+  которая опирается на несколько инструментов: проектные операции, контроль
+  исполнения стратегии, оценка зрелости стратегирования.
 
 Скиллы не заменяют стандарты, а переносят их в рабочий контур агента.
 Канонические источники живут отдельно и остаются источником истины.
@@ -33,6 +33,7 @@ MCP и применять сквозные практики поверх эти�
 | Практика | Скилл | Документация | Проверки |
 |---|---|---|---|
 | Проектные и межкартовые операции MCP | [`sociotech-project-operations`](skills/sociotech-project-operations) | [Описание](docs/sociotech-project-operations.md) | [Eval-сценарии](tests/sociotech-project-operations-evals.md) |
+| Контроль исполнения стратегии | [`strategy-execution-control`](skills/strategy-execution-control) | [Описание](docs/strategy-execution-control.md) | [Eval-сценарии](tests/strategy-execution-control-evals.md) |
 | Оценка зрелости стратегирования | [`strategy-maturity-assessment`](skills/strategy-maturity-assessment) | [Описание](docs/strategy-maturity-assessment.md) | [Eval-сценарии](tests/strategy-maturity-assessment-evals.md) |
 
 Машиночитаемый список опубликован в [`catalog.json`](catalog.json).
@@ -48,11 +49,13 @@ MCP и применять сквозные практики поверх эти�
 | Исследовать процесс и опыт участников, взаимодействия, каналы и барьеры | `experience-process-mapping` |
 | Спроектировать реализацию через поведение людей на каждом шаге | `story-implementation-map` |
 | Найти проект, прочитать историю, провести структурный аудит, миграцию или массовое изменение | `sociotech-project-operations` |
+| Сопоставить дела из трекера с гипотезами, разобрать расхождения или сравнить срезы | `strategy-execution-control` |
 | Понять, насколько устойчиво контур работает через стратегию, и выбрать следующую практику | `strategy-maturity-assessment` |
 
-Три вопроса помогают не перепутать близкие скиллы:
+Четыре вопроса помогают выбрать скилл.
 
 - **«Правильно ли построено?»** — скилл нотации соответствующего инструмента.
+- **«Какие задачи команда ведёт по выбранным гипотезам?»** — контроль исполнения стратегии.
 - **«Воспроизводится ли это в реальной работе или жизни?»** — оценка зрелости.
   Безупречная карта может сосуществовать с нулевой зрелостью, если её создали
   один раз и больше не используют.
@@ -162,6 +165,7 @@ MCP и применять сквозные практики поверх эти�
 | `experience-process-mapping` | [База знаний КПО](https://github.com/Byndyusoft/xp-mapping) и [методичка автора](https://ashapiro.gitbook.io/xpm) |
 | `story-implementation-map` | [Карта реализации историй](https://ashapiro.ru/articles/sim) |
 | `sociotech-project-operations` | [Возможности MCP Социотеха](https://sociotech.center/mcp) |
+| `strategy-execution-control` | [Связь стратегии с операционкой](https://github.com/Byndyusoft/hypothesismapping/blob/main/strategyoperations.md) и [MCP Социотеха](https://sociotech.center/mcp) |
 | `strategy-maturity-assessment` | [Модель зрелости стратегирования](https://github.com/Byndyusoft/hypothesismapping/blob/main/maturitymodel.md) |
 
 Версия стандарта, на которую опирается скилл, фиксируется в имени справочника —
@@ -202,6 +206,9 @@ MCP и применять сквозные практики поверх эти�
 │   │   ├── SKILL.md
 │   │   └── references/
 │   ├── story-implementation-map/
+│   │   ├── SKILL.md
+│   │   └── references/
+│   ├── strategy-execution-control/
 │   │   ├── SKILL.md
 │   │   └── references/
 │   └── strategy-maturity-assessment/
